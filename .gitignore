@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.env*
+*.tsbuildinfo
+next-env.d.ts
+sheet_sample.csv
+*.log
+.vercel
